@@ -546,7 +546,7 @@ To make use of the SDK on a FreeBSD host, you only need the built SDK and packag
 The canonical location for the SDK is `/usr/share/dotnet`
 
 The packages are normally hosted by Microsoft on their servers, but in lieu of that
-solution, you can reference a local cache, e.g. `/var/cache/dotnet`
+solution, you can reference a local cache, e.g. `/var/cache/nuget`
 
 To perform an install on a host you would copy `dotnet-sdk-3.1.103-freebsd-x64.tar.gz` and `nupkg` files to `/tmp`
 then
